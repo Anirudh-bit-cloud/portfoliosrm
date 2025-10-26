@@ -16,11 +16,23 @@
     }
 
     header {
-      background: linear-gradient(135deg, #0055a5, #0077cc);
+      background: linear-gradient(135deg, #004a99, #0077cc);
       color: white;
       text-align: center;
-      padding: 30px 15px;
+      padding: 25px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
       box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    header img {
+      height: 70px;
+      width: auto;
+      border-radius: 8px;
+      background: white;
+      padding: 5px;
     }
 
     header h1 {
@@ -50,8 +62,8 @@
     h2 {
       font-size: 18px;
       text-transform: uppercase;
-      color: #0055a5;
-      border-bottom: 2px solid #0055a5;
+      color: #004a99;
+      border-bottom: 2px solid #004a99;
       padding-bottom: 4px;
       margin-bottom: 10px;
     }
@@ -61,7 +73,7 @@
     }
 
     a {
-      color: #0055a5;
+      color: #004a99;
       text-decoration: none;
     }
 
@@ -83,19 +95,42 @@
     }
 
     .info strong {
-      color: #0055a5;
+      color: #004a99;
     }
 
     hr {
       border: 1px solid #ccc;
       margin: 25px 0;
     }
+
+    .pdf-btn {
+      display: block;
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .pdf-btn button {
+      background-color: #004a99;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .pdf-btn button:hover {
+      background-color: #0066cc;
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>PORT FOLIO</h1>
-    <p>21CSC203P – ADVANCED PROGRAMMING PRACTICE</p>
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/3a/SRM_Institute_of_Science_and_Technology_logo.png" alt="SRM Logo" />
+    <div>
+      <h1>SRM Institute of Science and Technology</h1>
+      <p><strong>Portfolio – Advanced Programming Practice (21CSC203P)</strong></p>
+    </div>
   </header>
 
   <main>
@@ -105,7 +140,6 @@
       <p><strong>Department of Computing Technologies</strong></p>
       <p><strong>Faculty of Engineering and Technology</strong></p>
       <p><strong>School of Computing</strong></p>
-      <p><strong>SRM Institute of Science and Technology</strong></p>
       <p><strong>Kattankulathur</strong></p>
       <p><strong>October 2025</strong></p>
     </div>
@@ -154,6 +188,10 @@
         Java/Python on LeetCode and attach proof of their submissions here.
       </p>
     </section>
+
+    <div class="pdf-btn">
+      <button onclick="window.print()">Download as PDF</button>
+    </div>
 
     <hr />
 
